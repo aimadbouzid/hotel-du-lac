@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+# fichiers de travail restés sur l'ordinateur
+originaux/
+.claude/settings.local.json
+qr-*.png

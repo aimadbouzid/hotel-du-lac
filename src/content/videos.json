@@ -1,0 +1,32 @@
+{
+  "videos": [
+    {
+      "titre": "L’hôtel et le lac Mézaïa vus du ciel",
+      "youtube": "",
+      "fichier": "/video/hero-16x9.mp4",
+      "image": "/video/hero-16x9.jpg",
+      "duree": "0:06"
+    },
+    {
+      "titre": "Visite de l’Hôtel du Lac",
+      "youtube": "",
+      "fichier": "",
+      "image": "",
+      "duree": ""
+    },
+    {
+      "titre": "Un mariage dans notre salle des fêtes",
+      "youtube": "",
+      "fichier": "",
+      "image": "",
+      "duree": ""
+    },
+    {
+      "titre": "Nos chambres",
+      "youtube": "",
+      "fichier": "",
+      "image": "",
+      "duree": ""
+    }
+  ]
+}

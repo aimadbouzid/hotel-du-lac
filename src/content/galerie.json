@@ -1,0 +1,24 @@
+{
+  "photos": [
+    {
+      "src": "/photos/hotel/salon-etage/02.jpg",
+      "legende": "Le lac Mézaïa depuis le salon d’étage"
+    },
+    {
+      "src": "/photos/hotel/salon-etage/01.jpg",
+      "legende": "Salon d’étage"
+    },
+    {
+      "src": "/photos/hotel/salon-etage/03.jpg",
+      "legende": "Couloir des chambres"
+    },
+    {
+      "src": "/photos/hotel/ascenseurs/02.jpg",
+      "legende": "Ascenseurs"
+    },
+    {
+      "src": "/photos/hotel/appartement/13.jpg",
+      "legende": "Vue depuis les étages"
+    }
+  ]
+}

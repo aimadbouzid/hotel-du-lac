@@ -1,0 +1,380 @@
+{
+  "chambres": [
+    {
+      "id": "single",
+      "nom": "Chambre Single",
+      "accroche": "Un lit, un coin salon, un bureau, une salle de bain privative.",
+      "personnesMax": 1,
+      "surface": 18,
+      "surfaceTexte": "",
+      "capacite": "1 personne",
+      "literie": "1 lit 140 × 190",
+      "vue": "Ville ou lac",
+      "etage": "1er – 7e étage",
+      "prix": 7300,
+      "prixHauteSaison": null,
+      "petitDejeunerInclus": true,
+      "photos": [
+        {
+          "src": "/photos/hotel/chambre-407/01.jpg",
+          "legende": "Vue d’ensemble"
+        },
+        {
+          "src": "/photos/hotel/chambre-407/02.jpg",
+          "legende": "Le lit"
+        },
+        {
+          "src": "/photos/hotel/chambre-407/03.jpg",
+          "legende": "Coin salon & bureau"
+        },
+        {
+          "src": "/photos/hotel/chambre-407/04.jpg",
+          "legende": "Bureau & rangements"
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "TV écran plat (satellite)",
+        "Salle de bain privative avec douche",
+        "Bureau",
+        "Coffre-fort",
+        "Ménage quotidien"
+      ],
+      "nonInclus": [
+        "Lit supplémentaire",
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "id": "double",
+      "nom": "Chambre Double",
+      "accroche": "Un lit double, un coin salon et un balcon.",
+      "personnesMax": 2,
+      "surface": 22,
+      "surfaceTexte": "",
+      "capacite": "2 adultes",
+      "literie": "1 lit double 160 × 200",
+      "vue": "Ville ou lac",
+      "etage": "1er – 7e étage",
+      "prix": 8300,
+      "prixHauteSaison": null,
+      "petitDejeunerInclus": true,
+      "photos": [
+        {
+          "src": "/photos/hotel/double-balcon/01.jpg",
+          "legende": "Vue d’ensemble"
+        },
+        {
+          "src": "/photos/hotel/double-balcon/02.jpg",
+          "legende": "Le lit"
+        },
+        {
+          "src": "/photos/hotel/double-balcon/03.jpg",
+          "legende": "Le lit & l’entrée"
+        },
+        {
+          "src": "/photos/hotel/double-balcon/04.jpg",
+          "legende": "Coin salon & bureau"
+        },
+        {
+          "src": "/photos/hotel/double-balcon/05.jpg",
+          "legende": "Fauteuils & bureau"
+        },
+        {
+          "src": "/photos/hotel/double-balcon/06.jpg",
+          "legende": "Le balcon"
+        },
+        {
+          "src": "/photos/hotel/double-balcon/08.jpg",
+          "legende": "Vue depuis le balcon"
+        },
+        {
+          "src": "/photos/hotel/double-balcon/07.jpg",
+          "legende": "Vue sur le parc"
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "TV écran plat (satellite)",
+        "Salle de bain privative avec douche",
+        "Bureau",
+        "Coffre-fort",
+        "Ménage quotidien",
+        "Balcon",
+        "Coin salon"
+      ],
+      "nonInclus": [
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "id": "familiale",
+      "nom": "Chambre Familiale",
+      "accroche": "Un lit double et deux lits simples dans la même chambre.",
+      "personnesMax": 4,
+      "surface": 28,
+      "surfaceTexte": "",
+      "capacite": "2 adultes + 2 enfants",
+      "literie": "1 lit double + 2 lits simples",
+      "vue": "Ville ou lac",
+      "etage": "1er – 7e étage",
+      "prix": 9300,
+      "prixHauteSaison": null,
+      "petitDejeunerInclus": true,
+      "photos": [
+        {
+          "src": "https://images.unsplash.com/photo-1743410973740-153f463a74e0?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Vue d’ensemble",
+          "credit": "Niraj Golhar"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1776500587913-6e55907a738e?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Les lits",
+          "credit": "Tran Vinh"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1790774881171-ab1fd3deaffd?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Autre angle",
+          "credit": "Rakib Khan"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1779870458288-95fd59cd2c5b?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Côté fenêtre",
+          "credit": "Sang Ho"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1664917555352-f3f66e57ccc2?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Salle de bain",
+          "credit": "Enis Yavuz"
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "TV écran plat (satellite)",
+        "Salle de bain privative avec douche",
+        "Bureau",
+        "Coffre-fort",
+        "Ménage quotidien",
+        "Coin salon"
+      ],
+      "nonInclus": [
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "id": "executive",
+      "nom": "Chambre Exécutive",
+      "accroche": "Chambre, salon séparé et terrasse avec vue sur le lac.",
+      "personnesMax": 2,
+      "surface": 32,
+      "surfaceTexte": "",
+      "capacite": "2 adultes",
+      "literie": "1 lit king size",
+      "vue": "Lac Mézaïa",
+      "etage": "Étages supérieurs",
+      "prix": 11000,
+      "prixHauteSaison": null,
+      "petitDejeunerInclus": true,
+      "photos": [
+        {
+          "src": "/photos/hotel/suite-terrasse/03.jpg",
+          "legende": "La chambre"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/04.jpg",
+          "legende": "Le lit"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/01.jpg",
+          "legende": "Le salon"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/02.jpg",
+          "legende": "Salon & coin repas"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/06.jpg",
+          "legende": "Bureau & télévision"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/07.jpg",
+          "legende": "Chambre & bureau"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/05.jpg",
+          "legende": "Le lit, autre angle"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/08.jpg",
+          "legende": "La terrasse"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/09.jpg",
+          "legende": "Vue sur le lac depuis la terrasse"
+        },
+        {
+          "src": "/photos/hotel/suite-terrasse/10.jpg",
+          "legende": "Vue sur la rue"
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "TV écran plat (satellite)",
+        "Salle de bain privative avec douche",
+        "Bureau",
+        "Coffre-fort",
+        "Ménage quotidien",
+        "Salon séparé",
+        "Terrasse meublée",
+        "Vue sur le lac"
+      ],
+      "nonInclus": [
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "id": "nuptiale",
+      "nom": "Chambre Nuptiale",
+      "accroche": "Grand lit, baignoire et décoration préparée pour les mariés.",
+      "personnesMax": 2,
+      "surface": 35,
+      "surfaceTexte": "",
+      "capacite": "2 adultes",
+      "literie": "1 lit king size",
+      "vue": "Lac Mézaïa",
+      "etage": "Étages supérieurs",
+      "prix": 12500,
+      "prixHauteSaison": null,
+      "petitDejeunerInclus": true,
+      "photos": [
+        {
+          "src": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Vue d’ensemble",
+          "credit": "Vojtech Bruzek"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1576354302919-96748cb8299e?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Le lit",
+          "credit": "Gabriel Alenius"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1630638846398-345dd98c1c83?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Fleurs à l’arrivée",
+          "credit": "Hung Dinh"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Baignoire",
+          "credit": "Jared Rice"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1527986654082-0b5b3fef2632?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Linge de bain",
+          "credit": "Jon Tyson"
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "TV écran plat (satellite)",
+        "Salle de bain privative avec douche",
+        "Bureau",
+        "Coffre-fort",
+        "Ménage quotidien",
+        "Décoration nuptiale",
+        "Petit-déjeuner en chambre"
+      ],
+      "nonInclus": [
+        "Animaux de compagnie"
+      ]
+    },
+    {
+      "id": "appartement",
+      "nom": "Appartement",
+      "accroche": "Plus de 100 m², plusieurs chambres, séjour et cuisine.",
+      "personnesMax": 5,
+      "surface": 100,
+      "surfaceTexte": "100 m² et plus",
+      "capacite": "Jusqu’à 5 personnes",
+      "literie": "Plusieurs chambres",
+      "vue": "Lac & ville",
+      "etage": "Dernier étage",
+      "prix": 15500,
+      "prixHauteSaison": null,
+      "petitDejeunerInclus": true,
+      "photos": [
+        {
+          "src": "/photos/hotel/appartement/02.jpg",
+          "legende": "Le séjour"
+        },
+        {
+          "src": "/photos/hotel/appartement/01.jpg",
+          "legende": "Séjour & salle à manger"
+        },
+        {
+          "src": "/photos/hotel/appartement/03.jpg",
+          "legende": "Le salon"
+        },
+        {
+          "src": "/photos/hotel/appartement/04.jpg",
+          "legende": "Salon & cuisine"
+        },
+        {
+          "src": "/photos/hotel/appartement/05.jpg",
+          "legende": "La salle à manger"
+        },
+        {
+          "src": "/photos/hotel/appartement/06.jpg",
+          "legende": "La cuisine"
+        },
+        {
+          "src": "/photos/hotel/appartement/08.jpg",
+          "legende": "La chambre parentale"
+        },
+        {
+          "src": "/photos/hotel/appartement/09.jpg",
+          "legende": "Chambre parentale, autre angle"
+        },
+        {
+          "src": "/photos/hotel/appartement/10.jpg",
+          "legende": "Chambre aux lits jumeaux"
+        },
+        {
+          "src": "/photos/hotel/appartement/11.jpg",
+          "legende": "Lits jumeaux, autre angle"
+        },
+        {
+          "src": "/photos/hotel/appartement/12.jpg",
+          "legende": "Le couloir"
+        },
+        {
+          "src": "/photos/hotel/appartement/13.jpg",
+          "legende": "Vue sur le lac Mézaïa"
+        },
+        {
+          "src": "/photos/hotel/appartement/14.jpg",
+          "legende": "Vue depuis la fenêtre"
+        }
+      ],
+      "equipements": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "TV écran plat (satellite)",
+        "Salle de bain privative avec douche",
+        "Bureau",
+        "Coffre-fort",
+        "Ménage quotidien",
+        "Plusieurs chambres",
+        "Grand séjour",
+        "Cuisine équipée"
+      ],
+      "nonInclus": [
+        "Animaux de compagnie"
+      ]
+    }
+  ]
+}

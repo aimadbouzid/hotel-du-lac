@@ -1,0 +1,56 @@
+{
+  "titre": "Situation",
+  "intro": "En face du lac Mézaïa, à environ 1 km du centre-ville de Béjaïa. Le mont Gouraya est au-dessus de la ville.",
+  "photo": {
+    "src": "/photos/exterieur/1.jpg",
+    "legende": "Béjaïa : la ville, le mont Gouraya et la mer."
+  },
+  "chiffres": [
+    {
+      "valeur": "124",
+      "libelle": "chambres"
+    },
+    {
+      "valeur": "3 ★",
+      "libelle": "classement"
+    },
+    {
+      "valeur": "4,3/5",
+      "libelle": "note Google (474 avis)"
+    },
+    {
+      "valeur": "24 h/24",
+      "libelle": "réception"
+    }
+  ],
+  "aProximite": [
+    {
+      "lieu": "Lac & parc Mézaïa",
+      "distance": "En face"
+    },
+    {
+      "lieu": "Centre-ville",
+      "distance": "≈ 1 km"
+    },
+    {
+      "lieu": "Place du 1er-Novembre",
+      "distance": "À quelques minutes"
+    },
+    {
+      "lieu": "Port de Béjaïa",
+      "distance": "≈ 2 km"
+    },
+    {
+      "lieu": "Aéroport Soummam – Abane Ramdane",
+      "distance": "≈ 15 min en voiture"
+    },
+    {
+      "lieu": "Parc national de Gouraya",
+      "distance": "≈ 9 km"
+    },
+    {
+      "lieu": "Pic des Singes & Cap Carbon",
+      "distance": "≈ 20 min en voiture"
+    }
+  ]
+}

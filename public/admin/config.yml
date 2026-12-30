@@ -1,0 +1,298 @@
+# =====================================================================
+#  ADMINISTRATION DU SITE — Hôtel du Lac, Béjaïa
+#  Espace d'édition : https://aimadbouzid.github.io/hotel-du-lac/admin/
+#  Chaque enregistrement met le site à jour en ligne (2 à 3 minutes).
+# =====================================================================
+
+app_title: Hôtel du Lac · Administration
+locale: fr
+
+backend:
+  name: github
+  repo: aimadbouzid/hotel-du-lac
+  branch: main
+  # connexion par jeton GitHub personnel (voir ADMINISTRATION.md)
+  auth_methods: [token]
+  commit_messages:
+    create: 'Ajout : {{collection}} « {{slug}} » (par {{author-name}})'
+    update: 'Modification : {{collection}} « {{slug}} » (par {{author-name}})'
+    delete: 'Suppression : {{collection}} « {{slug}} » (par {{author-name}})'
+    uploadMedia: 'Ajout du fichier {{path}} (par {{author-name}})'
+    deleteMedia: 'Suppression du fichier {{path}} (par {{author-name}})'
+
+# Toutes les photos du site sont dans public/photos.
+# Les nouvelles photos envoyées depuis l'admin vont dans public/photos/ajouts.
+media_folder: public/photos/ajouts
+public_folder: /photos/ajouts
+
+logo:
+  src: https://aimadbouzid.github.io/hotel-du-lac/logo/logo-dark.png
+
+# couleurs de l'hôtel (l'admin reste toujours en clair : voir index.html)
+theme:
+  colors:
+    accent: '#007a22'
+    background: '#ffffff'
+  border_radius: 8
+
+collections:
+  # ===================================================================
+  - name: hotel
+    label: L’hôtel
+    description: Informations générales, contact, page d’accueil.
+    icon: hotel
+    files:
+      - name: general
+        label: Informations & contact
+        file: src/content/general.json
+        format: json
+        fields:
+          - { label: Nom de l’hôtel, name: nom, widget: string }
+          - { label: Phrase d’accroche, name: slogan, widget: string }
+          - { label: Étoiles, name: etoiles, widget: number, value_type: int, min: 0, max: 5 }
+          - { label: Ville, name: ville, widget: string }
+          - { label: Monnaie, name: devise, widget: string, default: DA }
+          - { label: Nombre de chambres, name: nombreChambres, widget: number, value_type: int }
+          - { label: Afficher « Tarifs indicatifs » près des prix, name: tarifsIndicatifs, widget: boolean, hint: 'À décocher quand tous les prix sont validés.' }
+          - label: Note des clients
+            name: note
+            widget: object
+            collapsed: true
+            fields:
+              - { label: 'Note (ex. 4,3)', name: valeur, widget: string }
+              - { label: Sur, name: max, widget: number, value_type: int, default: 5 }
+              - { label: Nombre d’avis, name: avis, widget: number, value_type: int }
+              - { label: Source, name: source, widget: string, default: Google }
+          - label: Contact
+            name: contact
+            widget: object
+            fields:
+              - { label: Téléphone de la réception, name: telephone, widget: string }
+              - { label: WhatsApp, name: whatsapp, widget: string, required: false, hint: 'Numéro international, chiffres uniquement (ex. 213555123456). Vide = les boutons passent par e-mail.' }
+              - { label: E-mail affiché, name: email, widget: string }
+              - { label: Adresses qui reçoivent les réservations, name: emailsReservation, widget: list, field: { label: E-mail, name: email, widget: string }, hint: 'Le message du client est adressé à toutes ces adresses en même temps.' }
+              - { label: Adresse, name: adresse, widget: text }
+              - { label: Recherche Google Maps, name: rechercheCarte, widget: string, hint: 'Ce qui est cherché sur la carte (nom + rue).' }
+              - label: Réseaux sociaux
+                name: reseaux
+                widget: list
+                summary: '{{fields.nom}}'
+                fields:
+                  - { label: 'Nom (Instagram, Facebook…)', name: nom, widget: string }
+                  - { label: Lien, name: lien, widget: string, required: false, hint: 'Adresse complète. Vide = le lien n’est pas affiché.' }
+
+      - name: accueil
+        label: Page d’accueil
+        file: src/content/accueil.json
+        format: json
+        fields:
+          - label: Vues qui défilent (téléphone)
+            name: vues
+            widget: list
+            label_singular: vue
+            summary: '{{fields.titre1}} {{fields.titre2}}'
+            hint: 'La première vue est la vidéo aérienne (laisser sa photo vide). Les autres affichent une photo entière.'
+            fields:
+              - { label: Petit texte au-dessus, name: petitTexte, widget: string, hint: '{categories} et {prixMin} sont remplacés automatiquement.' }
+              - { label: Titre — ligne 1, name: titre1, widget: string }
+              - { label: Titre — ligne 2, name: titre2, widget: string, hint: 'Mettre un mot entre *étoiles* pour l’écrire en italique.' }
+              - { label: Texte du bouton, name: bouton, widget: string }
+              - { label: Le bouton mène à (identifiant de la section), name: section, widget: string, hint: 'ex. reception, chambres, restaurant, contact…' }
+              - { label: Durée (secondes), name: duree, widget: number, value_type: int, min: 3, max: 30 }
+              - { label: Photo, name: photo, widget: image, required: false }
+          - label: Photo d’accueil sur ordinateur
+            name: photoOrdinateur
+            widget: object
+            fields:
+              - { label: Photo, name: src, widget: image }
+              - { label: Description, name: legende, widget: string }
+          - label: Noms affichés sur la vidéo
+            name: lieux
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: '{{fields.label}}'
+            fields:
+              - { label: Repère (ne pas changer), name: id, widget: hidden }
+              - { label: Texte, name: label, widget: string }
+
+  # ===================================================================
+  - name: chambres
+    label: Chambres
+    description: Catégories de chambres, prix, équipements et photos.
+    icon: bed
+    files:
+      - name: chambres
+        label: Les chambres
+        file: src/content/chambres.json
+        format: json
+        fields:
+          - label: Catégories
+            name: chambres
+            widget: list
+            label_singular: chambre
+            summary: '{{fields.nom}} — {{fields.prix}} DA'
+            hint: 'L’ordre ici est l’ordre sur le site.'
+            fields:
+              - { label: Identifiant, name: id, widget: string, hint: 'Court, sans espace ni accent (ex. double, suite).' }
+              - { label: Nom, name: nom, widget: string }
+              - { label: Accroche, name: accroche, widget: string }
+              - { label: Prix par nuit, name: prix, widget: number, value_type: int }
+              - { label: Prix haute saison, name: prixHauteSaison, widget: number, value_type: int, required: false, hint: 'Facultatif.' }
+              - { label: Petit-déjeuner inclus, name: petitDejeunerInclus, widget: boolean, default: true }
+              - { label: Personnes maximum, name: personnesMax, widget: number, value_type: int, min: 1, hint: 'Sert au filtre « nombre de personnes ».' }
+              - { label: Capacité (texte), name: capacite, widget: string }
+              - { label: Surface (m²), name: surface, widget: number, value_type: int, required: false }
+              - { label: Surface (texte libre), name: surfaceTexte, widget: string, required: false, hint: 'Remplace le chiffre si rempli (ex. « 100 m² et plus »).' }
+              - { label: Literie, name: literie, widget: string }
+              - { label: Vue, name: vue, widget: string }
+              - { label: Étage, name: etage, widget: string }
+              - &photos
+                label: Photos
+                name: photos
+                widget: list
+                label_singular: photo
+                summary: '{{fields.legende}}'
+                hint: 'La première photo sert de couverture. Glissez pour changer l’ordre. Les photos ne sont jamais recadrées ni compressées.'
+                fields:
+                  - { label: Photo, name: src, widget: image }
+                  - { label: Légende, name: legende, widget: string, required: false, hint: 'Texte affiché sous la photo (ex. « La terrasse »).' }
+                  - { label: Crédit (photos d’illustration seulement), name: credit, widget: string, required: false, hint: 'À laisser vide pour une vraie photo de l’hôtel.' }
+              - { label: Équipements inclus, name: equipements, widget: list, field: { label: Équipement, name: e, widget: string } }
+              - { label: Non inclus, name: nonInclus, widget: list, required: false, field: { label: Élément, name: e, widget: string } }
+
+  # ===================================================================
+  - name: espaces
+    label: Espaces & services
+    description: Réception, restaurant, cafétéria, salles, parking… Ajoutez-en autant que nécessaire.
+    icon: storefront
+    files:
+      - name: espaces
+        label: Les espaces
+        file: src/content/espaces.json
+        format: json
+        fields:
+          - label: Espaces
+            name: espaces
+            widget: list
+            label_singular: espace
+            summary: '{{fields.titre}}'
+            hint: 'Chaque espace a sa page et son onglet. L’ordre ici est l’ordre du menu (les chambres viennent après le premier).'
+            fields:
+              - { label: Titre, name: titre, widget: string }
+              - { label: Identifiant, name: id, widget: string, hint: 'Adresse de la page, sans espace ni accent (ex. restaurant, piscine).' }
+              - { label: Nom court dans les onglets, name: menu, widget: string, required: false, hint: 'Facultatif (ex. « Fêtes » pour « Salle des fêtes »).' }
+              - { label: Afficher sur le site, name: visible, widget: boolean, default: true }
+              - { label: Présentation, name: intro, widget: text }
+              - { label: Points forts, name: pointsForts, widget: list, required: false, field: { label: Point fort, name: p, widget: string } }
+              - *photos
+              - { label: Capacités, name: capacites, widget: list, required: false, summary: '{{fields.libelle}} : {{fields.valeur}}', fields: &libelle_valeur [{ label: Libellé, name: libelle, widget: string }, { label: Valeur, name: valeur, widget: string }] }
+              - { label: Horaires, name: horaires, widget: list, required: false, summary: '{{fields.libelle}} : {{fields.valeur}}', fields: *libelle_valeur }
+              - { label: Titre du bloc des prix, name: titrePrix, widget: string, required: false, hint: 'ex. Formules, La carte, Tarif.' }
+              - label: Prix
+                name: prix
+                widget: list
+                required: false
+                summary: '{{fields.libelle}} — {{fields.prix}}'
+                fields:
+                  - { label: Libellé, name: libelle, widget: string }
+                  - { label: Prix, name: prix, widget: number, value_type: int, required: false, hint: 'Vide = « Sur devis ». 0 = « Inclus / Gratuit ».' }
+                  - { label: Unité, name: unite, widget: string, required: false, hint: 'ex. « / pers. »' }
+                  - { label: Précision, name: precision, widget: string, required: false }
+                  - { label: Afficher « à partir de », name: aPartirDe, widget: boolean, required: false, default: false }
+              - { label: Inclus, name: inclus, widget: list, required: false, field: { label: Élément, name: e, widget: string } }
+              - { label: Remarques, name: remarques, widget: list, required: false, field: { label: Remarque, name: r, widget: string } }
+              - label: Bouton
+                name: bouton
+                widget: object
+                required: false
+                collapsed: true
+                fields:
+                  - { label: Texte du bouton, name: texte, widget: string, required: false, hint: 'Vide = pas de bouton.' }
+                  - { label: Action, name: action, widget: select, options: [{ label: Appeler la réception, value: appeler }, { label: Envoyer un message, value: message }], default: message }
+                  - { label: Message préparé, name: message, widget: text, required: false }
+
+  # ===================================================================
+  - name: pages
+    label: Autres pages
+    icon: description
+    files:
+      - name: galerie
+        label: Services — photos de l’hôtel
+        file: src/content/galerie.json
+        format: json
+        fields:
+          - *photos
+      - name: equipements
+        label: Services — équipements (icônes)
+        file: src/content/equipements.json
+        format: json
+        fields:
+          - label: Équipements
+            name: equipements
+            widget: list
+            summary: '{{fields.libelle}}'
+            fields:
+              - label: Icône
+                name: icone
+                widget: select
+                options:
+                  - { label: Wi-Fi, value: wifi }
+                  - { label: Parking, value: parking }
+                  - { label: Petit-déjeuner, value: breakfast }
+                  - { label: Horloge, value: clock }
+                  - { label: Climatisation, value: snow }
+                  - { label: Restaurant, value: restaurant }
+                  - { label: Café, value: coffee }
+                  - { label: Fête, value: party }
+                  - { label: Réunion, value: meeting }
+                  - { label: Blanchisserie, value: laundry }
+                  - { label: Lac, value: lake }
+                  - { label: Ville, value: city }
+              - { label: Texte, name: libelle, widget: string }
+      - name: faq
+        label: Questions fréquentes
+        file: src/content/faq.json
+        format: json
+        fields:
+          - label: Questions
+            name: questions
+            widget: list
+            label_singular: question
+            summary: '{{fields.question}}'
+            fields:
+              - { label: Question, name: question, widget: string }
+              - { label: Réponse, name: reponse, widget: text }
+      - name: videos
+        label: Vidéos
+        file: src/content/videos.json
+        format: json
+        fields:
+          - label: Vidéos
+            name: videos
+            widget: list
+            label_singular: vidéo
+            summary: '{{fields.titre}}'
+            hint: 'Une vidéo sans fichier ni lien YouTube n’est pas affichée.'
+            fields:
+              - { label: Titre, name: titre, widget: string }
+              - { label: Lien YouTube, name: youtube, widget: string, required: false, hint: 'Adresse complète de la vidéo YouTube.' }
+              - { label: Ou fichier vidéo (MP4), name: fichier, widget: file, required: false, media_folder: /public/video, public_folder: /video }
+              - { label: Image d’attente (pour le fichier), name: image, widget: image, required: false }
+              - { label: Durée (ex. 1:30), name: duree, widget: string, required: false }
+      - name: situation
+        label: Situation
+        file: src/content/situation.json
+        format: json
+        fields:
+          - { label: Titre, name: titre, widget: string }
+          - { label: Présentation, name: intro, widget: text }
+          - label: Photo
+            name: photo
+            widget: object
+            fields:
+              - { label: Photo, name: src, widget: image }
+              - { label: Légende, name: legende, widget: string }
+          - { label: Chiffres clés, name: chiffres, widget: list, summary: '{{fields.valeur}} {{fields.libelle}}', fields: [{ label: Chiffre, name: valeur, widget: string }, { label: Libellé, name: libelle, widget: string }] }
+          - { label: À proximité, name: aProximite, widget: list, summary: '{{fields.lieu}} — {{fields.distance}}', fields: [{ label: Lieu, name: lieu, widget: string }, { label: Distance, name: distance, widget: string }] }

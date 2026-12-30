@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Hôtel du Lac · Administration</title>
+    <link rel="icon" href="../logo/logo-dark.png" />
+    <!-- Toujours en clair, même si l'ordinateur ou le téléphone est en mode sombre -->
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      (() => {
+        const html = document.documentElement;
+        const light = () => {
+          if (html.dataset.theme !== 'light') html.dataset.theme = 'light';
+          if (html.dataset.autoTheming !== 'false') html.dataset.autoTheming = 'false';
+        };
+        light();
+        new MutationObserver(light).observe(html, { attributes: true, attributeFilter: ['data-theme', 'data-auto-theming'] });
+      })();
+    </script>
+    <style>
+      html, body { background: #fff; }
+    </style>
+  </head>
+  <body>
+    <!-- Sveltia CMS (libre, licence MIT) : édition du contenu du site.
+         Chaque enregistrement est sauvegardé sur GitHub, puis le site
+         se reconstruit et se met en ligne tout seul. -->
+    <script src="https://unpkg.com/@sveltia/cms@5/dist/sveltia-cms.js"></script>
+  </body>
+</html>

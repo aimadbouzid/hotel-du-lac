@@ -1,0 +1,40 @@
+{
+  "nom": "Hôtel du Lac",
+  "slogan": "Face au lac Mézaïa, au cœur de Béjaïa.",
+  "etoiles": 3,
+  "ville": "Béjaïa",
+  "devise": "DA",
+  "nombreChambres": 124,
+  "tarifsIndicatifs": true,
+  "note": {
+    "valeur": "4,3",
+    "max": 5,
+    "avis": 474,
+    "source": "Google"
+  },
+  "contact": {
+    "telephone": "+213 44 20 20 22",
+    "whatsapp": "",
+    "email": "reservation@hoteldulacvert.dz",
+    "emailsReservation": [
+      "reservation@hoteldulacvert.dz",
+      "hebergement@hoteldulacvert.dz"
+    ],
+    "adresse": "Rue Hassiba Ben Bouali, Amriw — face au lac Mézaïa, 06000 Béjaïa",
+    "rechercheCarte": "Hôtel du Lac, Rue Hassiba Ben Bouali, Béjaïa",
+    "reseaux": [
+      {
+        "nom": "Instagram",
+        "lien": ""
+      },
+      {
+        "nom": "Facebook",
+        "lien": ""
+      },
+      {
+        "nom": "YouTube",
+        "lien": ""
+      }
+    ]
+  }
+}

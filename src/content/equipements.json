@@ -1,0 +1,52 @@
+{
+  "equipements": [
+    {
+      "icone": "wifi",
+      "libelle": "Wi-Fi gratuit"
+    },
+    {
+      "icone": "parking",
+      "libelle": "Parking privé gratuit"
+    },
+    {
+      "icone": "breakfast",
+      "libelle": "Petit-déjeuner inclus"
+    },
+    {
+      "icone": "clock",
+      "libelle": "Réception 24 h/24"
+    },
+    {
+      "icone": "snow",
+      "libelle": "Climatisation"
+    },
+    {
+      "icone": "restaurant",
+      "libelle": "Restaurant"
+    },
+    {
+      "icone": "coffee",
+      "libelle": "Cafétéria"
+    },
+    {
+      "icone": "party",
+      "libelle": "Salle des fêtes"
+    },
+    {
+      "icone": "meeting",
+      "libelle": "Salle de conférence"
+    },
+    {
+      "icone": "laundry",
+      "libelle": "Blanchisserie"
+    },
+    {
+      "icone": "lake",
+      "libelle": "Vue sur le lac"
+    },
+    {
+      "icone": "city",
+      "libelle": "Centre-ville à pied"
+    }
+  ]
+}

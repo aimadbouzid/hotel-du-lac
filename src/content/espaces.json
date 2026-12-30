@@ -1,0 +1,526 @@
+{
+  "espaces": [
+    {
+      "id": "reception",
+      "titre": "Réception",
+      "menu": "",
+      "visible": true,
+      "intro": "Ouverte 24 h/24, au rez-de-chaussée. Arrivée à partir de 14 h, départ avant 12 h. Pièce d’identité demandée.",
+      "pointsForts": [
+        "Ouverte 24 h/24",
+        "Wi-Fi gratuit",
+        "Parking privé gratuit",
+        "Petit-déjeuner inclus"
+      ],
+      "photos": [
+        {
+          "src": "/photos/hotel/hall/03.jpg",
+          "legende": "Le hall"
+        },
+        {
+          "src": "/photos/hotel/hall/01.jpg",
+          "legende": "Le comptoir de réception"
+        },
+        {
+          "src": "/photos/hotel/hall/05.jpg",
+          "legende": "Le salon du hall"
+        },
+        {
+          "src": "/photos/hotel/hall/06.jpg",
+          "legende": "Coin salon"
+        },
+        {
+          "src": "/photos/hotel/hall/09.jpg",
+          "legende": "La bibliothèque"
+        },
+        {
+          "src": "/photos/hotel/hall/08.jpg",
+          "legende": "Le salon orange"
+        },
+        {
+          "src": "/photos/hotel/hall/11.jpg",
+          "legende": "Vers la réception"
+        },
+        {
+          "src": "/photos/hotel/hall/14.jpg",
+          "legende": "Le salon bleu"
+        },
+        {
+          "src": "/photos/hotel/hall/16.jpg",
+          "legende": "Coin détente"
+        },
+        {
+          "src": "/photos/hotel/hall/18.jpg",
+          "legende": "Luminaire du hall"
+        }
+      ],
+      "capacites": [],
+      "horaires": [
+        {
+          "libelle": "Réception",
+          "valeur": "24 h/24 — 7 j/7"
+        },
+        {
+          "libelle": "Arrivée",
+          "valeur": "dès 14 h"
+        },
+        {
+          "libelle": "Départ",
+          "valeur": "avant 12 h"
+        },
+        {
+          "libelle": "Petit-déjeuner",
+          "valeur": "06 h 30 – 10 h 30"
+        }
+      ],
+      "titrePrix": "Services",
+      "prix": [
+        {
+          "libelle": "Petit-déjeuner continental",
+          "prix": 0,
+          "unite": "",
+          "precision": "Inclus dans le prix de la chambre"
+        },
+        {
+          "libelle": "Parking privé",
+          "prix": 0,
+          "unite": "",
+          "precision": "Gratuit pour les clients"
+        },
+        {
+          "libelle": "Wi-Fi dans tout l’hôtel",
+          "prix": 0,
+          "unite": ""
+        },
+        {
+          "libelle": "Blanchisserie & pressing",
+          "prix": null,
+          "unite": ""
+        },
+        {
+          "libelle": "Lit supplémentaire",
+          "prix": null,
+          "unite": ""
+        },
+        {
+          "libelle": "Départ tardif",
+          "prix": null,
+          "unite": ""
+        }
+      ],
+      "inclus": [],
+      "remarques": [
+        "Pièce d’identité demandée à l’arrivée.",
+        "Animaux de compagnie non admis."
+      ],
+      "bouton": {
+        "texte": "Appeler la réception",
+        "action": "appeler",
+        "message": ""
+      }
+    },
+    {
+      "id": "restaurant",
+      "titre": "Restaurant",
+      "menu": "",
+      "visible": true,
+      "intro": "Cuisine algérienne et méditerranéenne. Buffet du petit-déjeuner le matin, déjeuner et dîner à la carte ou au menu.",
+      "pointsForts": [
+        "Buffet du matin",
+        "Cuisine maison",
+        "Groupes & banquets"
+      ],
+      "photos": [
+        {
+          "src": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=80",
+          "legende": "La salle",
+          "credit": "Nick Karvounis"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Le buffet",
+          "credit": "Saile Ilyas"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Un plat du jour",
+          "credit": "Jay Wennington"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1775403834267-fe58bef7d35c?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Pâtisseries du matin",
+          "credit": "Peter Muniz"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1606787947151-1c54964042e5?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Les tables",
+          "credit": "Barun Ghosh"
+        }
+      ],
+      "capacites": [],
+      "horaires": [
+        {
+          "libelle": "Petit-déjeuner",
+          "valeur": "06 h 30 – 10 h 30"
+        },
+        {
+          "libelle": "Déjeuner",
+          "valeur": "12 h 00 – 15 h 00"
+        },
+        {
+          "libelle": "Dîner",
+          "valeur": "19 h 00 – 22 h 30"
+        }
+      ],
+      "titrePrix": "Formules",
+      "prix": [
+        {
+          "libelle": "Petit-déjeuner (clients de l’hôtel)",
+          "prix": 0,
+          "unite": "",
+          "precision": "Inclus"
+        },
+        {
+          "libelle": "Menu du jour (entrée + plat + dessert)",
+          "prix": 1800,
+          "unite": "/ pers."
+        },
+        {
+          "libelle": "Menu du soir",
+          "prix": 2500,
+          "unite": "/ pers."
+        },
+        {
+          "libelle": "Plats à la carte",
+          "prix": 1200,
+          "unite": "",
+          "aPartirDe": true
+        }
+      ],
+      "inclus": [],
+      "remarques": [],
+      "bouton": {
+        "texte": "Réserver une table",
+        "action": "message",
+        "message": "Bonjour, je souhaite réserver une table au restaurant de l’Hôtel du Lac (Béjaïa)."
+      }
+    },
+    {
+      "id": "cafeteria",
+      "titre": "Cafétéria",
+      "menu": "",
+      "visible": true,
+      "intro": "Café, thé, jus frais et pâtisseries. Ouverte aux clients de l’hôtel et aux visiteurs.",
+      "pointsForts": [
+        "Ouverte aux non-résidents",
+        "Vue sur le lac",
+        "Pâtisseries"
+      ],
+      "photos": [
+        {
+          "src": "https://images.unsplash.com/photo-1567880905822-56f8e06fe630?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Le comptoir",
+          "credit": "Keghan Crossland"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1770739539412-d9e1021429cf?auto=format&fit=crop&w=1600&q=80",
+          "legende": "La salle",
+          "credit": "Clément Proust"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1545418314-7ce0b9b53901?auto=format&fit=crop&w=1600&q=80",
+          "legende": "La machine à café",
+          "credit": "Jonathan Borba"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1621135177072-57c9b6242e7a?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Un café",
+          "credit": "Caleb"
+        }
+      ],
+      "capacites": [],
+      "horaires": [
+        {
+          "libelle": "Tous les jours",
+          "valeur": "07 h 00 – 23 h 00"
+        }
+      ],
+      "titrePrix": "La carte",
+      "prix": [
+        {
+          "libelle": "Café / Expresso",
+          "prix": 150,
+          "unite": ""
+        },
+        {
+          "libelle": "Café crème / Cappuccino",
+          "prix": 250,
+          "unite": ""
+        },
+        {
+          "libelle": "Thé à la menthe",
+          "prix": 150,
+          "unite": ""
+        },
+        {
+          "libelle": "Jus frais",
+          "prix": 350,
+          "unite": ""
+        },
+        {
+          "libelle": "Boisson fraîche",
+          "prix": 150,
+          "unite": ""
+        },
+        {
+          "libelle": "Pâtisserie",
+          "prix": 200,
+          "unite": ""
+        }
+      ],
+      "inclus": [],
+      "remarques": [],
+      "bouton": null
+    },
+    {
+      "id": "salle-des-fetes",
+      "titre": "Salle des fêtes",
+      "menu": "Fêtes",
+      "visible": true,
+      "intro": "Mariages, fiançailles, henné, anniversaires. Service traiteur de l’hôtel, chambres pour les invités et parking sur place.",
+      "pointsForts": [
+        "Mariages & fiançailles",
+        "Henné",
+        "Invités logés sur place",
+        "Parking"
+      ],
+      "photos": [
+        {
+          "src": "https://images.unsplash.com/photo-1763429338698-439aa108e7fb?auto=format&fit=crop&w=1600&q=80",
+          "legende": "La salle dressée",
+          "credit": "Justin Chien"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1780593116478-c46838f86523?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Soirée de mariage",
+          "credit": "Lucas T Photography"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=80",
+          "legende": "La table d’honneur",
+          "credit": "Ibrahim Boran"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1542665952-14513db15293?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Les lustres",
+          "credit": "Omar Rodriguez"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1769812343590-485512e27838?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Décoration florale",
+          "credit": "Jonathan Borba"
+        }
+      ],
+      "capacites": [
+        {
+          "libelle": "Salle polyvalente — assis",
+          "valeur": "300 pers."
+        },
+        {
+          "libelle": "Salle polyvalente — cocktail",
+          "valeur": "450 pers."
+        },
+        {
+          "libelle": "Chambres pour les invités",
+          "valeur": "124"
+        }
+      ],
+      "horaires": [
+        {
+          "libelle": "Visites de la salle",
+          "valeur": "Sur rendez-vous"
+        },
+        {
+          "libelle": "Événements",
+          "valeur": "Jusqu’à 01 h 00"
+        }
+      ],
+      "titrePrix": "Formules",
+      "prix": [
+        {
+          "libelle": "Mariage — soirée complète",
+          "prix": null,
+          "unite": ""
+        },
+        {
+          "libelle": "Fiançailles / Henné",
+          "prix": null,
+          "unite": ""
+        },
+        {
+          "libelle": "Anniversaire / Réception",
+          "prix": null,
+          "unite": ""
+        }
+      ],
+      "inclus": [
+        "Tables & chaises",
+        "Sonorisation",
+        "Éclairage",
+        "Climatisation",
+        "Service traiteur de l’hôtel",
+        "Parking"
+      ],
+      "remarques": [
+        "Devis personnalisé selon la date, le nombre d’invités et le menu choisi."
+      ],
+      "bouton": {
+        "texte": "Demander un devis",
+        "action": "message",
+        "message": "Bonjour, je souhaite un devis pour la salle des fêtes de l’Hôtel du Lac (Béjaïa). Date : … Nombre d’invités : … Type d’événement : …"
+      }
+    },
+    {
+      "id": "conference",
+      "titre": "Salle de conférence",
+      "menu": "Conférence",
+      "visible": true,
+      "intro": "Réunions, formations, séminaires. Location à la demi-journée ou à la journée, pause-café et déjeuner possibles.",
+      "pointsForts": [
+        "Séminaires",
+        "Formations",
+        "Pause-café",
+        "Wi-Fi"
+      ],
+      "photos": [
+        {
+          "src": "https://images.unsplash.com/photo-1764810815228-b7f9432eec5c?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Réunion en petit comité",
+          "credit": "John Renzzel"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1766802981801-4b4a9a1d8f1c?auto=format&fit=crop&w=1600&q=80",
+          "legende": "La grande table",
+          "credit": "Neon Wang"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Disposition en théâtre",
+          "credit": "Headway"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1628062699790-7c45262b82b4?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Les fauteuils",
+          "credit": "Michael Fousert"
+        }
+      ],
+      "capacites": [
+        {
+          "libelle": "En théâtre",
+          "valeur": "80 pers."
+        },
+        {
+          "libelle": "En U",
+          "valeur": "35 pers."
+        },
+        {
+          "libelle": "Autour d’une table",
+          "valeur": "20 pers."
+        }
+      ],
+      "horaires": [
+        {
+          "libelle": "Réservation",
+          "valeur": "À la demi-journée ou à la journée"
+        }
+      ],
+      "titrePrix": "Formules",
+      "prix": [
+        {
+          "libelle": "Demi-journée",
+          "prix": null,
+          "unite": ""
+        },
+        {
+          "libelle": "Journée d’étude (salle + pause-café + déjeuner)",
+          "prix": null,
+          "unite": ""
+        },
+        {
+          "libelle": "Pause-café",
+          "prix": null,
+          "unite": "/ pers."
+        }
+      ],
+      "inclus": [
+        "Vidéoprojecteur & écran",
+        "Sonorisation & micros",
+        "Wi-Fi",
+        "Climatisation",
+        "Bouteilles d’eau"
+      ],
+      "remarques": [
+        "Devis selon le nombre de participants et la durée."
+      ],
+      "bouton": {
+        "texte": "Demander un devis",
+        "action": "message",
+        "message": "Bonjour, je souhaite un devis pour la salle de conférence de l’Hôtel du Lac (Béjaïa). Date : … Participants : … Durée : …"
+      }
+    },
+    {
+      "id": "parking",
+      "titre": "Parking",
+      "menu": "",
+      "visible": true,
+      "intro": "Parking privé, gratuit pour les clients pendant tout le séjour.",
+      "pointsForts": [
+        "Gratuit",
+        "Privé",
+        "Réservé aux clients"
+      ],
+      "photos": [
+        {
+          "src": "https://images.unsplash.com/photo-1616363088386-31c4a8414858?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Les places",
+          "credit": "Michael Fousert"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1593280405106-e438ebe93f5b?auto=format&fit=crop&w=1600&q=80",
+          "legende": "En journée",
+          "credit": "m"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1630165356623-266076eaceb6?auto=format&fit=crop&w=1600&q=80",
+          "legende": "Stationnement",
+          "credit": "Sara Kurfeß"
+        }
+      ],
+      "capacites": [],
+      "horaires": [
+        {
+          "libelle": "Accès",
+          "valeur": "24 h/24"
+        }
+      ],
+      "titrePrix": "Tarif",
+      "prix": [
+        {
+          "libelle": "Stationnement des clients",
+          "prix": 0,
+          "unite": "",
+          "precision": "Pendant tout le séjour"
+        }
+      ],
+      "inclus": [],
+      "remarques": [
+        "Nombre de places limité : prévenez la réception si vous venez à plusieurs voitures."
+      ],
+      "bouton": {
+        "texte": "Appeler la réception",
+        "action": "appeler",
+        "message": ""
+      }
+    }
+  ]
+}

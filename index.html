@@ -7,9 +7,13 @@
     <meta name="description" content="Hôtel du Lac, Béjaïa : 124 chambres face au lac Mézaïa, petit-déjeuner inclus, restaurant, cafétéria, salle des fêtes et salle de conférence. Photos, prix et demande de réservation en ligne." />
     <meta name="theme-color" content="#ffffff" />
     <!-- Tant que le design n'est pas chargé : écran blanc propre (jamais de texte brut) -->
-    <style id="boot">html,body{background:#fff;margin:0}body>:not(.curtain),.curtain>*{visibility:hidden}.curtain{z-index:200;background:#fff;position:fixed;inset:0}</style>
-    <link rel="icon" type="image/png" href="./logo/favicon.png" />
-    <link rel="apple-touch-icon" href="./logo/apple-touch-icon.png" />
+    <style id="boot">
+      html, body { margin: 0; background: #fff; }
+      body > :not(.curtain), .curtain > * { visibility: hidden; }
+      .curtain { position: fixed; inset: 0; z-index: 200; background: #fff; }
+    </style>
+    <link rel="icon" type="image/png" href="/logo/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo/apple-touch-icon.png" />
 
     <!-- Aperçu WhatsApp / Facebook (remplacer l'image une fois les photos livrées) -->
     <meta property="og:type" content="website" />
@@ -45,8 +49,6 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-BN_pzPgY.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BOWYRAX4.css">
   </head>
   <body>
     <a class="skip-link" href="#reception">Aller au contenu</a>
@@ -106,5 +108,6 @@
     <!-- Fiche chambre (plein écran) -->
     <div class="room" id="room" role="dialog" aria-modal="true" aria-labelledby="room-title" hidden></div>
 
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>

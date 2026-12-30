@@ -1,0 +1,48 @@
+{
+  "photoOrdinateur": {
+    "src": "/photos/hotel/hall/03.jpg",
+    "legende": "Le hall de l’Hôtel du Lac, Béjaïa"
+  },
+  "lieux": [
+    {
+      "id": "hotel",
+      "label": "Hôtel du Lac"
+    },
+    {
+      "id": "gouraya",
+      "label": "Gouraya"
+    },
+    {
+      "id": "lac",
+      "label": "Lac Mézaïa"
+    }
+  ],
+  "vues": [
+    {
+      "petitTexte": "Hôtel 3 étoiles · Béjaïa",
+      "titre1": "Hôtel",
+      "titre2": "*du* Lac",
+      "bouton": "Découvrir l’hôtel",
+      "section": "reception",
+      "duree": 9
+    },
+    {
+      "petitTexte": "Réception ouverte 24 h/24",
+      "titre1": "Le hall",
+      "titre2": "d’accueil",
+      "bouton": "Voir la réception",
+      "section": "reception",
+      "duree": 6,
+      "photo": "/photos/hotel/hall/03.jpg"
+    },
+    {
+      "petitTexte": "{categories} catégories · dès {prixMin}",
+      "titre1": "Les",
+      "titre2": "chambres",
+      "bouton": "Voir les chambres",
+      "section": "chambres",
+      "duree": 6,
+      "photo": "/photos/hotel/double-balcon/01.jpg"
+    }
+  ]
+}

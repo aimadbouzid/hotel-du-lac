@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "question": "À quelle heure puis-je arriver et partir ?",
+      "reponse": "Arrivée à partir de 14 h 00, départ avant 12 h 00. La réception est ouverte 24 h/24 : vous pouvez arriver tard le soir."
+    },
+    {
+      "question": "Le petit-déjeuner est-il compris ?",
+      "reponse": "Oui, le petit-déjeuner est inclus dans le prix des chambres. Il est servi de 6 h 30 à 10 h 30."
+    },
+    {
+      "question": "Y a-t-il un parking ?",
+      "reponse": "Oui, un parking privé gratuit est réservé aux clients de l’hôtel."
+    },
+    {
+      "question": "Comment réserver ?",
+      "reponse": "Le plus simple : le bouton « Réserver », qui prépare votre demande sur WhatsApp avec vos dates. Vous pouvez aussi appeler la réception. Aucun paiement n’est demandé en ligne."
+    },
+    {
+      "question": "Les animaux sont-ils acceptés ?",
+      "reponse": "Non, les animaux de compagnie ne sont pas admis."
+    },
+    {
+      "question": "Peut-on organiser un mariage ou un séminaire ?",
+      "reponse": "Oui : la salle polyvalente accueille mariages, fiançailles et anniversaires, et la salle de conférence les séminaires. Demandez un devis sur WhatsApp."
+    },
+    {
+      "question": "Où se trouve l’hôtel ?",
+      "reponse": "Rue Hassiba Ben Bouali, à Amriw, face au lac Mézaïa, à environ 1 km du centre-ville de Béjaïa."
+    }
+  ]
+}
