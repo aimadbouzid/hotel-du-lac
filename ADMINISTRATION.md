@@ -58,4 +58,4 @@ Toutes les modifications sont gardées avec le nom de leur auteur : on peut reve
 - Contenu : `src/content/*.json` (modifié par l’admin) — mise en forme : `src/data/hotel.js`.
 - Configuration de l’admin : `public/admin/config.yml` (Sveltia CMS, libre).
 - Mise en ligne automatique : `.github/workflows/mise-en-ligne.yml` (GitHub Actions → GitHub Pages).
-- Nouvelles photos envoyées depuis l’admin : `public/photos/ajouts/`.
+- Photos : `public/photos/` (bibliothèque de l’admin, nouvelles photos comprises).

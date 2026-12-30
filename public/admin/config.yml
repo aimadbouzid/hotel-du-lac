@@ -20,10 +20,11 @@ backend:
     uploadMedia: 'Ajout du fichier {{path}} (par {{author-name}})'
     deleteMedia: 'Suppression du fichier {{path}} (par {{author-name}})'
 
-# Toutes les photos du site sont dans public/photos.
-# Les nouvelles photos envoyées depuis l'admin vont dans public/photos/ajouts.
-media_folder: public/photos/ajouts
-public_folder: /photos/ajouts
+# Bibliothèque de photos de l'admin = tout le dossier public/photos :
+# les agents voient et réutilisent les photos existantes, et y ajoutent les nouvelles.
+media_folder: public/photos
+public_folder: /photos
+site_url: https://aimadbouzid.github.io/hotel-du-lac
 
 logo:
   src: https://aimadbouzid.github.io/hotel-du-lac/logo/logo-dark.png
